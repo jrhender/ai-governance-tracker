@@ -1,0 +1,49 @@
+# events/2026-11-26-ai-compute-access-fund-expanded.yaml
+
+id: ai-compute-access-fund-expanded-2026
+type: GovernmentAnnouncement
+schema_type: Event
+
+title: "Government of Canada adds $700 million to the AI Compute Access Fund"
+date: 2026-11-26
+status: completed
+
+location:
+  name: "Toronto, Ontario"
+  schema_type: Place
+
+organizations:
+  - id: ised-canada
+    role: organizer
+
+description: >
+  In Toronto, Evan Solomon, Minister of Artificial Intelligence and Digital
+  Innovation, announces a $700-million expansion of the AI Compute Access
+  Fund, bringing it to $1 billion. The expanded fund prioritizes sovereign
+  compute capacity in Canada, widens eligibility and updates cost-sharing
+  levels, and opens a first targeted call for health and life sciences
+  projects. It reports more than $52 million for 45 more companies, for more
+  than $118 million across 89 companies in total. It does not give
+  the new cost-sharing levels, eligibility criteria or call deadline.
+
+related_artifacts:
+  - id: canadian-sovereign-ai-compute-strategy
+
+tags:
+  - ai-compute-access-fund
+  - sovereign-ai-compute-strategy
+  - compute
+  - evan-solomon
+  - ised
+  - federal-government
+
+links:
+  - label: "Canada.ca — $700 million expansion of the AI Compute Access Fund"
+    url: https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html
+    icon: document
+  - label: "Canada.ca — Backgrounder: support for 45 Canadian companies"
+    url: https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html
+    icon: document
+  - label: "ISED — AI Compute Access Fund"
+    url: https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund
+    icon: document

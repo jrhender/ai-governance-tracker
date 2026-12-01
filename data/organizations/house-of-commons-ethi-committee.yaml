@@ -1,0 +1,20 @@
+# organizations/house-of-commons-ethi-committee.yaml
+
+id: house-of-commons-ethi-committee
+type: GovernmentOrganization
+schema_type: GovernmentOrganization
+country: ca
+
+name: "Standing Committee on Access to Information, Privacy and Ethics"
+short_name: "ETHI"
+url: https://www.ourcommons.ca/Committees/en/ETHI
+wikipedia: https://en.wikipedia.org/wiki/Standing_Committee_on_Access_to_Information,_Privacy_and_Ethics
+
+parent_org: House of Commons of Canada
+
+tags:
+  - federal-government
+  - canadian
+  - house-of-commons
+  - standing-committee
+  - parliament

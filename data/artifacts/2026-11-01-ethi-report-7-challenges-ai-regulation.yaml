@@ -1,0 +1,138 @@
+# artifacts/2026-11-01-ethi-report-7-challenges-ai-regulation.yaml
+#
+# published_date is the first of the month: the report's cover reads
+# "November 2026" and the exact date it was presented to the House has not
+# been confirmed. Replace it once the tabling date is known.
+
+id: ethi-report-7-challenges-ai-regulation-2026
+type: Report
+schema_type: CreativeWork
+
+title: "Challenges Posed by Artificial Intelligence and its Regulation (ETHI, Seventh Report)"
+published_date: 2026-11-01
+
+organizations:
+  - id: house-of-commons-ethi-committee
+    role: author
+
+summary: "The House ethics and privacy committee's report on AI and its regulation, with 26 recommendations on sovereignty, superintelligence, general-purpose AI regulation, government AI use and safety research."
+description: >
+  The seventh report of the House of Commons Standing Committee on Access to
+  Information, Privacy and Ethics (45th Parliament, 1st Session; Chair John
+  Brassard), dated November 2026. The study followed a motion adopted on
+  17 September 2025 and hearings from November 2025 to February 2026, and the
+  committee said it was particularly interested in the development of
+  superintelligence. The report makes 26 recommendations to the Government of
+  Canada, ranging from digital sovereignty and sovereign AI infrastructure to
+  making the management of AI and superintelligence, and the regulation of
+  general-purpose AI, government priorities. It also recommends a standing
+  House committee on AI, accountability for generative AI companies whose
+  systems malfunction or cannot be controlled, and more transparency and
+  independent audit of AI used by government. A dissenting opinion of the
+  Conservative Party of Canada and a supplementary opinion of the Bloc
+  Québécois are appended. The report requests a government response under
+  Standing Order 109. The exact tabling date and response deadline have not
+  been confirmed.
+
+policy_recommendations:
+  - id: rec-ethi-7-001
+    title: "Promote digital sovereignty"
+    summary: "Promote Canada's digital sovereignty."
+  - id: rec-ethi-7-002
+    title: "Fund sovereign AI infrastructure"
+    summary: "Support funding for sovereign AI infrastructure, including sovereign data centres, servers and intellectual property."
+  - id: rec-ethi-7-003
+    title: "Make AI and superintelligence management a priority"
+    summary: "Make the management of artificial intelligence and superintelligence a government priority."
+  - id: rec-ethi-7-004
+    title: "Publicly recognize emerging AI risks"
+    summary: "Publicly recognize emerging risks from AI systems and superintelligence, including threats to national and global security."
+  - id: rec-ethi-7-005
+    title: "Convene a House committee on AI"
+    summary: "Convene a Standing Committee of the House of Commons on artificial intelligence, including superintelligence."
+  - id: rec-ethi-7-006
+    title: "Label AI-generated content"
+    summary: "Develop a labelling standard for AI-generated content and take part in developing such a standard internationally."
+  - id: rec-ethi-7-007
+    title: "Require AI platform transparency in elections"
+    summary: "Impose transparency requirements on AI platforms during election campaigns, covering content traceability and deepfakes."
+  - id: rec-ethi-7-008
+    title: "Support an international AI safe-deployment body"
+    summary: "Invest in creating a new international organization, or strengthening an existing one, to support the safe deployment of AI."
+  - id: rec-ethi-7-009
+    title: "Hold generative AI companies accountable"
+    summary: "Amend the legislative framework so generative AI companies are accountable for malfunctions in their systems, and prohibit deploying systems they cannot control or prevent from acting in an uncontrolled or dangerous manner."
+  - id: rec-ethi-7-010
+    title: "Review existing legislation sector by sector"
+    summary: "Review existing legislation sector by sector to see whether AI is already covered, identify gaps and determine the amendments needed to regulate everyday AI use at the federal level."
+  - id: rec-ethi-7-011
+    title: "Recognize privacy as a fundamental right"
+    summary: "Recognize privacy as a fundamental right in privacy legislation."
+  - id: rec-ethi-7-012
+    title: "Prioritize public-good AI and adopt a national strategy"
+    summary: "Prioritize AI development in sectors that demonstrably advance the public good and adopt a national AI strategy focused on public-interest domains."
+  - id: rec-ethi-7-013
+    title: "Adopt standards-based AI regulation"
+    summary: "Promote standards-based AI regulation of online and physical harms, without over-indexing regulation for these tools."
+  - id: rec-ethi-7-014
+    title: "Make general-purpose AI regulation a priority"
+    summary: "Make the regulation of general-purpose AI a government priority."
+  - id: rec-ethi-7-015
+    title: "Strengthen resilience to AI disruption"
+    summary: "Strengthen resilience through support for workers laid off because of AI, regulation of deepfakes and better protection of critical infrastructure against cyberattacks."
+  - id: rec-ethi-7-016
+    title: "Compensate people harmed by generative AI"
+    summary: "Require companies developing and marketing generative AI to compensate people who suffer mental health harms or personal tragedy from using it, based on restorative justice."
+  - id: rec-ethi-7-017
+    title: "Create conditions for SMEs to succeed"
+    summary: "Create conditions for small and medium enterprises to succeed through a positive regulatory environment, relevant investment tools and tax incentives for productivity and AI adoption."
+  - id: rec-ethi-7-018
+    title: "Require departments to disclose AI systems"
+    summary: "Require government departments to publicly disclose which AI systems they use."
+  - id: rec-ethi-7-019
+    title: "Guarantee human review of administrative decisions"
+    summary: "Guarantee a right to human review of administrative decisions made by government departments."
+  - id: rec-ethi-7-020
+    title: "Audit government AI independently"
+    summary: "Establish independent audits of the use of AI systems by government."
+  - id: rec-ethi-7-021
+    title: "Set guidelines for AI in federal HR"
+    summary: "Establish guidelines for the use of AI in human resources management within the federal government."
+  - id: rec-ethi-7-022
+    title: "Fund AI control, verification and safety research"
+    summary: "Fund research and research centres advancing controls for generative AI, direct funding toward AI verification technologies and continue funding AI safety research."
+    mitigation: fund-ai-safety-research
+  - id: rec-ethi-7-023
+    title: "Fund research on transparent, ethical AI"
+    summary: "Provide financial support for research into transparent and ethically responsible AI."
+  - id: rec-ethi-7-024
+    title: "Fund research on AI's effects on the brain and society"
+    summary: "Provide financial support for research on the effects of AI on the brain, particularly for people affected by AI-related mental health issues, and on the societal implications of generative AI use."
+  - id: rec-ethi-7-025
+    title: "Build public trust in AI"
+    summary: "Continue to foster initiatives that build public trust in AI."
+  - id: rec-ethi-7-026
+    title: "Improve digital and AI literacy"
+    summary: "Invest in initiatives that improve digital literacy and AI skills in Canada."
+
+links:
+  - label: "House of Commons — ETHI Seventh Report"
+    url: https://www.ourcommons.ca/documentviewer/en/45-1/ETHI/report-7
+    icon: document
+  - label: "House of Commons — Report 7 (PDF)"
+    url: https://www.ourcommons.ca/content/Committee/451/ETHI/Reports/RP14335403/451_ETHI_Rpt7_PDF/451_ETHI_Rpt7-e.pdf
+    icon: document
+  - label: "House of Commons — ETHI committee"
+    url: https://www.ourcommons.ca/Committees/en/ETHI
+    icon: website
+
+tags:
+  - parliament
+  - house-of-commons
+  - ethi
+  - committee-report
+  - superintelligence
+  - digital-sovereignty
+  - general-purpose-ai
+  - policy-recommendations
+  - federal-government

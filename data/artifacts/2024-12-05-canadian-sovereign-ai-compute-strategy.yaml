@@ -106,6 +106,13 @@ stages:
   - date: 2026-06-04
     stage: "Carried into Canada's national AI strategy"
     note: "AI for All makes a national public AI supercomputer and sovereign compute and cloud infrastructure a headline measure of its sovereign-AI pillar"
+  - date: 2026-11-26
+    stage: "AI Compute Access Fund expanded by $700M"
+    note: "Fund rises to $1B, prioritizes sovereign compute capacity, and opens a first call for health and life sciences projects; 45 more companies funded"
+    links:
+      - label: "Canada.ca — $700 million expansion of the AI Compute Access Fund"
+        url: https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html
+        icon: document
 
 links:
   - label: "ISED — Canadian Sovereign AI Compute Strategy"

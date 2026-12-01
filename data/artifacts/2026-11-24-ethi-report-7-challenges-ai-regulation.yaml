@@ -1,25 +1,25 @@
-# artifacts/2026-11-01-ethi-report-7-challenges-ai-regulation.yaml
-#
-# published_date is the first of the month: the report's cover reads
-# "November 2026" and the exact date it was presented to the House has not
-# been confirmed. Replace it once the tabling date is known.
+# artifacts/2026-11-24-ethi-report-7-challenges-ai-regulation.yaml
 
 id: ethi-report-7-challenges-ai-regulation-2026
 type: Report
 schema_type: CreativeWork
 
 title: "Challenges Posed by Artificial Intelligence and its Regulation (ETHI, Seventh Report)"
-published_date: 2026-11-01
+published_date: 2026-11-24
 
 organizations:
   - id: house-of-commons-ethi-committee
     role: author
 
+derives_from:
+  - id: ethi-report-7-tabled-2026
+    relationship: tabled_in
+
 summary: "The House ethics and privacy committee's report on AI and its regulation, with 26 recommendations on sovereignty, superintelligence, general-purpose AI regulation, government AI use and safety research."
 description: >
   The seventh report of the House of Commons Standing Committee on Access to
   Information, Privacy and Ethics (45th Parliament, 1st Session; Chair John
-  Brassard), dated November 2026. The study followed a motion adopted on
+  Brassard), tabled in the House of Commons on 24 November 2026. The study followed a motion adopted on
   17 September 2025 and hearings from November 2025 to February 2026, and the
   committee said it was particularly interested in the development of
   superintelligence. The report makes 26 recommendations to the Government of
@@ -31,8 +31,7 @@ description: >
   independent audit of AI used by government. A dissenting opinion of the
   Conservative Party of Canada and a supplementary opinion of the Bloc
   Québécois are appended. The report requests a government response under
-  Standing Order 109. The exact tabling date and response deadline have not
-  been confirmed.
+  Standing Order 109; the response deadline has not been confirmed.
 
 policy_recommendations:
   - id: rec-ethi-7-001

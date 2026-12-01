@@ -1,0 +1,51 @@
+# events/2026-11-24-ethi-report-7-tabled.yaml
+
+id: ethi-report-7-tabled-2026
+type: Publication
+schema_type: Event
+
+title: "ETHI tables its report on AI and its regulation in the House of Commons"
+date: 2026-11-24
+status: completed
+
+location:
+  name: "House of Commons, Ottawa"
+  schema_type: Place
+
+organizations:
+  - id: house-of-commons-ethi-committee
+    role: organizer
+
+description: >
+  The House of Commons Standing Committee on Access to Information, Privacy
+  and Ethics tables its seventh report, "Challenges Posed by Artificial
+  Intelligence and its Regulation", in the House. Following a study launched
+  in September 2025, the report makes 26 recommendations to the government,
+  including making the management of AI and superintelligence, and the
+  regulation of general-purpose AI, government priorities, and creating a
+  standing House committee on AI. It requests a government response. A
+  Conservative dissenting opinion and a Bloc Québécois supplementary opinion
+  are appended.
+
+related_artifacts:
+  - id: ethi-report-7-challenges-ai-regulation-2026
+
+tags:
+  - parliament
+  - house-of-commons
+  - ethi
+  - committee-report
+  - superintelligence
+  - general-purpose-ai
+  - federal-government
+
+links:
+  - label: "House of Commons — ETHI Seventh Report"
+    url: https://www.ourcommons.ca/documentviewer/en/45-1/ETHI/report-7
+    icon: document
+  - label: "House of Commons — Report 7 (PDF)"
+    url: https://www.ourcommons.ca/content/Committee/451/ETHI/Reports/RP14335403/451_ETHI_Rpt7_PDF/451_ETHI_Rpt7-e.pdf
+    icon: document
+  - label: "House of Commons — ETHI committee"
+    url: https://www.ourcommons.ca/Committees/en/ETHI
+    icon: website

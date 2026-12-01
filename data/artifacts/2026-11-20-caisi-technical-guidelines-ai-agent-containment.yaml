@@ -1,0 +1,64 @@
+# artifacts/2026-11-20-caisi-technical-guidelines-ai-agent-containment.yaml
+#
+# published_date is the date the CAISI index page lists. The guidelines page
+# itself shows no publication date and was last modified on 2026-11-30.
+
+id: caisi-technical-guidelines-ai-agent-containment-2026
+type: PolicyDocument
+schema_type: CreativeWork
+
+title: "Technical Guidelines for AI Agent Containment"
+published_date: 2026-11-20
+
+organizations:
+  - id: caisi
+    role: publisher
+  - id: ised-canada
+    role: publisher
+
+summary: "CAISI guidance on containing cyber-capable AI agents during development, testing and evaluation, built on decades of computer-security practice and written for CAISI by University of Toronto and Vector Institute researchers."
+description: >
+  Technical guidance published by the Canadian AI Safety Institute for the
+  development, testing and evaluation of cyber-capable AI agents. It was
+  developed for CAISI by Meenatchi Sundaram Muthu Selva Annamalai, Jonas Guan,
+  Thomas Ristenpart, David Lie, Gururaj Saileshwar and Nicolas Papernot, whom
+  CAISI describes as researchers at the University of Toronto and the Vector
+  Institute. It says AI agents sometimes take harmful actions contrary to
+  their users' intentions, that alignment and sandboxing have not eliminated
+  such incidents, and that no containment system can be perfectly secure. It
+  adapts more than 50 years of computer-security lessons to reduce the
+  likelihood of harm and limit the damage when containment fails.
+
+
+  The guidance is modular and organized in three parts. Security policies
+  cover least privilege, default deny, network isolation, defense-in-depth,
+  verifiability, observability and a human able to halt the agent. Enforcement
+  mechanisms cover a restricted and monitored agent harness, hardware-isolated
+  virtual machines on a hardened host, and network controls that replace live
+  internet access with a static cache. Human procedures cover who authorizes a
+  run, pre-run checks, incident handling and risk assessment of the whole
+  deployment. Organizations are meant to select and calibrate the measures to
+  their own risk assessment. The intended audience is model developers,
+  evaluators, security architects and others who develop, deploy, test or
+  regulate AI agents, particularly those with advanced cyber capabilities.
+  The page does not say whether the guidance is voluntary.
+
+links:
+  - label: "ISED — Technical Guidelines for AI Agent Containment"
+    url: https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment
+    icon: document
+  - label: "Technical Guidelines for AI Agent Containment (PDF)"
+    url: https://ised-isde.canada.ca/site/ised/sites/default/files/documents/AI-CAIS-Report-en.pdf
+    icon: document
+  - label: "ISED — Canadian AI Safety Institute"
+    url: https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute
+    icon: website
+
+tags:
+  - caisi
+  - ai-agents
+  - containment
+  - cybersecurity
+  - technical-guidance
+  - ai-safety
+  - federal-government

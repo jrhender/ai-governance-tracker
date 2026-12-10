@@ -1,0 +1,44 @@
+# events/2026-11-30-gc-statement-ai-enabled-cyber-threat-activity.yaml
+
+id: gc-statement-ai-enabled-cyber-threat-activity-2026
+type: GovernmentAnnouncement
+schema_type: Event
+title: "Government of Canada reports AI-enabled cyber threat activity on its networks"
+date: 2026-11-30
+status: completed
+
+location:
+  name: "Ottawa, Ontario"
+  schema_type: Place
+
+organizations:
+  - id: treasury-board-secretariat
+    role: organizer
+
+description: >
+  The Office of the Chief Information Officer of the Government of Canada
+  states that over the past several weeks the government has detected
+  unauthorized activity within its networks, which appears to result from
+  malicious cyber threat actors using AI-enabled tools. It says it may
+  temporarily take some public-facing web pages and services offline while
+  security patches are applied, continues to investigate, and will have the
+  responsible department notify anyone whose information is affected. The
+  statement names no actor or specific systems, and gives no scale.
+
+tags:
+  - cybersecurity
+  - ai-enabled-threats
+  - cyber-incident
+  - treasury-board-secretariat
+  - federal-government
+
+links:
+  - label: "TBS — Statement from the Office of the Chief Information Officer on cyber threat activity"
+    url: https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html
+    icon: document
+  - label: "Cyber Centre — Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks"
+    url: https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks
+    icon: document
+  - label: "TBS — Direction on Government of Canada Cyber Security Readiness in the Frontier AI Era"
+    url: https://www.canada.ca/en/government/system/digital-government/policies-standards/spin/direction-government-canada-cyber-security-readiness-frontier-artificial-intelligence-era.html
+    icon: document

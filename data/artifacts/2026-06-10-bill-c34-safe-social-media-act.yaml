@@ -8,11 +8,13 @@ title: "Bill C-34 — Safe Social Media Act"
 published_date: 2026-06-10  # introduction / first reading date
 
 lifecycle_status: active
-current_stage: "First reading in the House of Commons, 10 June 2026"
+current_stage: "In committee: referred to the Standing Committee on Canadian Heritage after second reading on 29 October 2026"
 
 organizations:
   - id: canadian-heritage
     role: sponsor
+  - id: house-of-commons-chpc-committee
+    role: reviewed_by
 
 summary: "Would create a federal online-safety regime aimed at protecting children: a minimum social-media age of 16, mandated age verification, platform duty-to-act-responsibly obligations, and a new Digital Safety Commission of Canada."
 description: |
@@ -42,13 +44,30 @@ description: |
   parasocial relationships with vulnerable users and giving harmful advice
   while appearing authoritative.
 
-  As of writing the bill sits at first reading; Parliament rises for the summer
-  on 19 June 2026, with sittings resuming 21 September 2026.
+  The bill passed second reading on 29 October 2026 and was referred to the
+  Standing Committee on Canadian Heritage, which was still considering it in
+  early December. On 8 December 2026 the Privacy Commissioner of Canada told
+  the committee he welcomes the bill's focus on protecting children, and made
+  four recommendations on age assurance, intimate content shared without
+  consent, and the harms of synthetic content.
 
 stages:
   - date: 2026-06-10
     stage: "Introduction and first reading"
     note: "Bill C-34 introduced in the House of Commons by the Minister of Canadian Identity and Culture."
+  - date: 2026-10-29
+    stage: "Second reading passed; referred to the Standing Committee on Canadian Heritage"
+    note: "Second reading debate ran on 21 and 28 October 2026."
+  - date: 2026-11-17
+    stage: "Committee consideration under way"
+    note: "LEGISinfo lists committee meetings 53 to 58 between 17 November and 3 December 2026."
+  - date: 2026-12-08
+    stage: "Privacy Commissioner appears before the committee"
+    note: "Philippe Dufresne welcomes the bill and makes four recommendations: age-assurance safeguards, a wider definition of intimate content shared without consent, consent measures in digital safety plans, and attention to synthetic-content harms when judging labelling measures."
+    links:
+      - label: "OPC — Statement to the Standing Committee on Canadian Heritage on Bill C-34"
+        url: https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261208/
+        icon: document
 
 provisions:
   - id: chatbot-scope
@@ -85,6 +104,15 @@ provisions:
       with a pathway for services to seek an exemption if they can demonstrate
       sufficient safeguards for children. Age-appropriate protections extend to
       regulated chatbot services.
+  - id: synthetic-content-measures
+    title: "Synthetic content measures for social media"
+    summary: >
+      Require regulated social media services to implement measures on
+      synthetic content, defined as realistic audio or visual representations
+      made by electronic means, including AI, that are likely to be mistaken
+      for authentic recordings. The Privacy Commissioner has asked that the
+      Commission weigh privacy, reputation, impersonation and fraud harms when
+      judging whether labelling measures are adequate.
   - id: digital-safety-commission
     title: "Digital Safety Commission of Canada"
     summary: >

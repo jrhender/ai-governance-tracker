@@ -1,0 +1,20 @@
+# organizations/house-of-commons-chpc-committee.yaml
+
+id: house-of-commons-chpc-committee
+type: GovernmentOrganization
+schema_type: GovernmentOrganization
+country: ca
+
+name: "Standing Committee on Canadian Heritage"
+short_name: "CHPC"
+url: https://www.ourcommons.ca/Committees/en/CHPC
+wikipedia: https://en.wikipedia.org/wiki/Standing_Committee_on_Canadian_Heritage
+
+parent_org: House of Commons of Canada
+
+tags:
+  - federal-government
+  - canadian
+  - house-of-commons
+  - standing-committee
+  - parliament

@@ -1,0 +1,47 @@
+# events/2026-12-09-carney-house-of-commons-strategic-autonomy-speech.yaml
+
+id: carney-house-of-commons-strategic-autonomy-speech-2026
+type: GovernmentAnnouncement
+schema_type: Event
+title: "PM Carney addresses the House of Commons on Canada's strategic autonomy, with AI and cyber announcements"
+date: 2026-12-09
+status: completed
+
+location:
+  name: "House of Commons, Ottawa, Ontario"
+  schema_type: Place
+
+organizations:
+  - id: pmo-canada
+    role: organizer
+  - id: caisi
+    role: participant
+
+description: >
+  In a House of Commons address, PM Mark Carney says Canada's sovereignty now
+  depends on cyber security and AI. Beyond cyber threats, he says the rapid
+  advance of AI, "including the prospect of recursive self-improvement",
+  raises graver risks, including biological weapons and systems whose
+  objectives depart from their deployers'; "humans, not algorithms, must
+  remain in control". He announces up to $1.6 billion for Cohere, a $1 billion
+  AI Compute Access Fund, the BOREALIS defence initiative, expanded Canadian
+  AI Safety Institute testing and a Sovereign Technology Alliance with
+  Germany, and proposes an international technology stability council.
+
+tags:
+  - strategic-autonomy
+  - sovereign-ai
+  - cybersecurity
+  - ai-enabled-threats
+  - ai-safety
+  - recursive-self-improvement
+  - international-cooperation
+  - global-governance
+  - compute
+  - mark-carney
+  - federal-government
+
+links:
+  - label: "PM's Office — Prime Minister Carney addresses the House of Commons on Canada's strategic autonomy"
+    url: https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy
+    icon: document

@@ -19,14 +19,14 @@ organizations:
 
 description: >
   In a House of Commons address, PM Mark Carney says Canada's sovereignty now
-  depends on cyber security and AI, and that "humans, not algorithms, must
-  remain in control". He warns AI is accelerating cyber threats after recent
-  attacks on federal departments, and announces up to $1.6 billion for
-  Cohere, a $1 billion AI Compute Access Fund, the BOREALIS defence
-  initiative, expanded Canadian AI Safety Institute testing, and a Sovereign
-  Technology Alliance with Germany. Canada backs the Paris call and proposes
-  an international technology stability council modelled on the Financial
-  Stability Board.
+  depends on cyber security and AI. Beyond cyber threats, he says the rapid
+  advance of AI, "including the prospect of recursive self-improvement",
+  raises graver risks, including biological weapons and systems whose
+  objectives depart from their deployers'; "humans, not algorithms, must
+  remain in control". He announces up to $1.6 billion for Cohere, a $1 billion
+  AI Compute Access Fund, the BOREALIS defence initiative, expanded Canadian
+  AI Safety Institute testing and a Sovereign Technology Alliance with
+  Germany, and proposes an international technology stability council.
 
 tags:
   - strategic-autonomy
@@ -34,6 +34,7 @@ tags:
   - cybersecurity
   - ai-enabled-threats
   - ai-safety
+  - recursive-self-improvement
   - international-cooperation
   - global-governance
   - compute

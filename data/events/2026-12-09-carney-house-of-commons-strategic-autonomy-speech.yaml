@@ -1,0 +1,58 @@
+# events/2026-12-09-carney-house-of-commons-strategic-autonomy-speech.yaml
+
+id: carney-house-of-commons-strategic-autonomy-speech-2026
+type: GovernmentAnnouncement
+schema_type: Event
+title: "PM Carney addresses the House of Commons on Canada's strategic autonomy, with AI and cyber announcements"
+date: 2026-12-09
+status: completed
+
+location:
+  name: "House of Commons, Ottawa, Ontario"
+  schema_type: Place
+
+organizations:
+  - id: pmo-canada
+    role: organizer
+  - id: caisi
+    role: participant
+
+description: >
+  In an address to the House of Commons, Prime Minister Mark Carney argues
+  that Canada's sovereignty now depends on cyber security and artificial
+  intelligence as well as geography and the rules-based international order.
+  He says "humans, not algorithms, must remain in control". He reports recent
+  cyber attacks on federal departments (an intrusion at Global Affairs Canada
+  was contained) and warns that AI is accelerating cyber threats, along with
+  longer-term risks such as biological weapons and systems whose goals
+  diverge from their operators'. The government's response has three parts:
+  investment in the Communications Security Establishment and the Canadian
+  Centre for Cyber Security, closer work with trusted allies, and readiness
+  to use offensive cyber capabilities against malicious actors. Announcements
+  include up to $1.6 billion to invest in Cohere, a $1 billion AI Compute
+  Access Fund, expanded support for AI research institutes, a defence and
+  security initiative called BOREALIS, expanded testing through the Canadian
+  AI Safety Institute, a Sovereign Technology Alliance with Germany, and a
+  compute and research partnership with the EU. Canada also backs the Paris
+  call for AI safety and security, proposes an international council on
+  technology stability modelled on the Financial Stability Board, and
+  welcomes the G20's plan to prioritise AI next year. Carney says Canada
+  wants a voice in AI standards, developer accountability, early-warning
+  systems and independent pre-release testing of advanced models.
+
+tags:
+  - strategic-autonomy
+  - sovereign-ai
+  - cybersecurity
+  - ai-enabled-threats
+  - ai-safety
+  - international-cooperation
+  - global-governance
+  - compute
+  - mark-carney
+  - federal-government
+
+links:
+  - label: "PM's Office — Prime Minister Carney addresses the House of Commons on Canada's strategic autonomy"
+    url: https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy
+    icon: document

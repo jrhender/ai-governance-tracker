@@ -1,0 +1,34 @@
+# data/events/2026-12-01-cigi-ai-stability-board-proposal-published.yaml
+
+id: cigi-ai-stability-board-proposal-published-2026
+type: Publication
+schema_type: Event
+title: "CIGI publishes \"The World Needs an AI Stability Board\""
+date: 2026-12-01  # approximate: original CIGI date not verified
+
+organizations:
+  - id: cigi-global-ai-risks-initiative
+    role: publisher
+
+description: >
+  CIGI publishes an article by Paul Samson proposing an AI Stability Board
+  modelled on the Financial Stability Board: a voluntary, non-binding forum
+  started by willing countries, with governments, AI developers and
+  independent evaluators. It may grow into the
+  Technology Stability Board that PM Carney has endorsed. Details are from a translated repost, not
+  the CIGI page.
+
+related_artifacts:
+  - id: cigi-world-needs-ai-stability-board-2026
+
+tags:
+  - international-cooperation
+  - global-governance
+  - ai-safety
+  - cigi
+  - financial-stability-board
+
+links:
+  - label: "CIGI — The World Needs an AI Stability Board"
+    url: https://www.cigionline.org/articles/the-world-needs-an-ai-stability-board/
+    icon: website

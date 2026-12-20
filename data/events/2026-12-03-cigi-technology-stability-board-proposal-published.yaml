@@ -1,0 +1,36 @@
+# data/events/2026-12-03-cigi-technology-stability-board-proposal-published.yaml
+
+id: cigi-technology-stability-board-proposal-published-2026
+type: Publication
+schema_type: Event
+title: "CIGI publishes draft proposal for a Technology Stability Board"
+date: 2026-12-03
+
+organizations:
+  - id: cigi-global-ai-risks-initiative
+    role: publisher
+
+description: >
+  CIGI's Paul Samson, Matthew da Mota and Duncan Cass-Beggs publish a draft
+  for comment proposing a Technology Stability Board, building on the
+  AI Stability Board idea and Prime Minister Carney's call for a technology
+  stability board. It envisages about 12 founding countries, a small
+  secretariat, a provisional launch at the Geneva AI Summit on 21-22 June 2027
+  and reporting to the G20.
+
+related_artifacts:
+  - id: cigi-proposal-technology-stability-board-2026
+  - id: cigi-world-needs-ai-stability-board-2026
+
+tags:
+  - international-cooperation
+  - global-governance
+  - ai-safety
+  - cigi
+  - financial-stability-board
+  - g20
+
+links:
+  - label: "CIGI — Proposal to Establish a Technology Stability Board"
+    url: https://www.cigionline.org/publications/proposal-to-establish-a-technology-stability-board/
+    icon: document

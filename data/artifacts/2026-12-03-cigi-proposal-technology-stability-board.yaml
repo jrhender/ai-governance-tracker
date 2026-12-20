@@ -1,0 +1,51 @@
+# artifacts/2026-12-03-cigi-proposal-technology-stability-board.yaml
+
+id: cigi-proposal-technology-stability-board-2026
+type: PolicyDocument
+schema_type: CreativeWork
+
+title: "Proposal to Establish a Technology Stability Board"
+published_date: 2026-12-03  # date listed on CIGI's site; the document itself is a "Draft for Comment" dated 2026-12-01
+
+authors:
+  - name: "Paul Samson"
+    role: author
+  - name: "Matthew da Mota"
+    role: author
+  - name: "Duncan Cass-Beggs"
+    role: author
+
+organizations:
+  - id: cigi-global-ai-risks-initiative
+    role: publisher
+
+summary: "CIGI draft proposal for a Technology Stability Board: a non-binding, government-led forum of about 12 founding countries to manage systemic AI risks, with a provisional launch targeted for June 2027."
+description: >
+  Slide-format draft for comment from CIGI. It proposes a Technology Stability
+  Board modelled on the Financial Stability Board: a government-led
+  coordination forum, not a regulator, reporting to the G20. It would cover
+  three categories of systemic AI risk (frontier capability, interdependence
+  and concentration, and economic security and financial risks), with four
+  functions: assessing systemic vulnerabilities, building common standards,
+  incident sharing and crisis preparedness, and implementation review. It
+  proposes about 12 founding countries and a small secretariat, possibly
+  Canada-based. Launch path: a proposed UK G20 working group in early 2027,
+  a provisional launch at the Geneva AI Summit on 21-22 June 2027, and
+  operations from Q3 2027.
+
+derives_from:
+  - id: cigi-ai-stability-board-proposal-published-2026
+    relationship: informed_by
+
+links:
+  - label: "CIGI — Proposal to Establish a Technology Stability Board"
+    url: https://www.cigionline.org/publications/proposal-to-establish-a-technology-stability-board/
+    icon: document
+
+tags:
+  - international-cooperation
+  - global-governance
+  - ai-safety
+  - cigi
+  - financial-stability-board
+  - g20
